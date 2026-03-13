@@ -45,14 +45,33 @@ Yes for the pre-existing tests, AI helped me understand how they worked and the 
 ## 4. What did you learn about Streamlit and state?
 
 - In your own words, explain why the secret number kept changing in the original app.
+
+If st.session_state.secret were assigned without an if guard, Streamlit would regenerate it on every rerun, causing the secret to change each time the player interacted with the app. The fix is wrapping the initialization in if 'secret' not in st.session_state: so it only runs once.
+
 - How would you explain Streamlit "reruns" and session state to a friend who has never used Streamlit?
-- What change did you make that finally gave the game a stable secret number?
+
+Imagine every time you click a button on a webpage, the entire Python script runs again from the top. That's Streamlit — every interaction (button click, typing, checkbox toggle) triggers a full re-run of your code. Normally that would reset all your variables to their starting values, making it impossible to remember anything between interactions.
+
+session_state is Streamlit's solution — it's like a small notepad that persists across reruns. Anything you store in st.session_state survives the re-run and stays available.
+
+- What change did you make that finally gave the game a stable secret number? My number was not changing so fixing the New Game button to use random.randint(low, high) instead of the hardcoded random.randint(1, 100)
 
 ---
 
 ## 5. Looking ahead: your developer habits
 
 - What is one habit or strategy from this project that you want to reuse in future labs or projects?
+
+I want to reuse being able to get code runthrough to understand the code before looking for bugs. Also the python virtual env where I can install dependencies without affecting the whole pythong installation
+
   - This could be a testing habit, a prompting strategy, or a way you used Git.
+
 - What is one thing you would do differently next time you work with AI on a coding task?
+
+Try to propmpt it with a solution I have more before asking for its input
+
 - In one or two sentences, describe how this project changed the way you think about AI generated code.
+
+I used to think that AI generated code means little to no human interaction but now I see that programmers are still very much needed.
+
+

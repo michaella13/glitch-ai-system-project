@@ -25,13 +25,12 @@ It wrote the code, ran away, and now the game is unplayable.
 
 ## 📝 Document Your Experience
 
-- [ ] Describe the game's purpose.
-- [ ] Detail which bugs you found.
-- [ ] Explain what fixes you applied.
+Game Glitch Investigator is a number guessing game where the player tries to guess a secret number within a limited number of attempts. The player selects a difficulty level (Easy, Normal, or Hard) which controls the number range and attempt limit. After each guess the game tells you if the answer is higher or lower, and your score updates based on how quickly you guess correctly.
+ f app.py into logic_utils.py, separating game logic from the UI layer.
 
 ## 📸 Demo
 
-- [ ] [Insert a screenshot of your fixed, winning game here]
+- [ screenshot.png] 
 
 ## 🚀 Stretch Features
 
